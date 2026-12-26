@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2D Radiance Cascades Lab</title>
+<meta name="description" content="Radiance Cascades による 2D グローバルイルミネーションを、ブラウザで遊びながら 1 パスずつ覗ける WebGL2 デモ">
+<meta property="og:title" content="2D Radiance Cascades Lab">
+<meta property="og:description" content="Real-time 2D global illumination in WebGL2, with every pass visible.">
+<meta property="og:image" content="https://kumi0708.github.io/2d-radiance-cascades-lab/docs/images/hero-alley.jpg">
+<meta name="theme-color" content="#0b0a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%230b0a12' d='M0 0h16v16H0z'/><path fill='%23ff8a3c' d='M5 3h6v1h1v7h-1v1H5v-1H4V4h1z'/><path fill='%23ffe0a0' d='M7 6h2v4H7z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage"><canvas id="view"></canvas><canvas id="overlay"></canvas><div id="split" hidden role="slider" tabindex="0" aria-label="split"></div></main>
+<div id="ui">
+  <header>
+    <h1>Radiance Cascades Lab</h1>
+    <nav id="scenes"></nav>
+  </header>
+  <section id="caption" aria-live="polite"></section>
+  <div id="dock"><div id="tools" role="toolbar"></div><div id="colors"></div></div>
+  <button id="panelToggle" aria-expanded="true"></button>
+  <aside id="panel"></aside>
+  <div id="stats"></div>
+</div>
+<div id="fatal" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
